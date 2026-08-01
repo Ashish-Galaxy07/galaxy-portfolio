@@ -2,7 +2,7 @@
 
 A personal portfolio site built as a living product rather than a template.
 
-**Live site:** [your-vercel-url-here](#) <!-- update once deployed -->
+**Check out :** https://galaxy-portfolio-five.vercel.app/
 
 ## Tech stack
 
