@@ -45,7 +45,7 @@ export const portfolio = {
         "A responsive portfolio that combines content strategy, motion, and interface craft to make projects and progress easy to explore.",
       outcome: "Built with reusable content and component patterns for continuous iteration.",
       tech: ["React", "TypeScript", "Framer Motion"],
-      github: "https://github.com/Ashish-Galaxy07/my-final-portfolio",
+      github: "https://github.com/Ashish-Galaxy07/galaxy-portfolio",
       image: portfolioImage,
     },
     // {
