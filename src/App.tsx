@@ -8,7 +8,7 @@ import {
   useSpring,
   useTransform,
 } from "framer-motion";
-import { ArrowDown, ArrowUpRight, Download, Github, Linkedin, Mail, Menu, X } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Download, Github, Instagram, Linkedin, Mail, Menu, X } from "lucide-react";
 import { portfolio } from "./content/portfolio";
 
 const nav = ["Work", "About", "Skills", "Journey", "Contact"];
@@ -388,6 +388,10 @@ function Footer() {
         <a href={`mailto:${portfolio.email}`}>
           <Mail size={18} />
           <span className="sr-only">Email</span>
+        </a>
+        <a href={portfolio.socials.instagram} target="_blank" rel="noreferrer">
+          <Instagram size={18} />
+          <span className="sr-only">LinkedIn</span>
         </a>
       </div>
       <a href="#top">Back to top ↑</a>

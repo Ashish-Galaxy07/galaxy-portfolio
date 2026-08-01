@@ -23,7 +23,7 @@ export const portfolio = {
     { category: "Languages", items: ["Java", "Python", "JavaScript", "C++", "Assembly"] },
     { category: "Full Stack", items: ["React", "TypeScript", "HTML & CSS", "Tailwind CSS", "Next.js", "NestJS","Rest APIs"] },
     { category: "Workflow", items: ["Git & GitHub", "Figma", "Vite", "Vercel", "VS Code"] },
-    { category: "Foundations", items: ["Data Structures", "OOP", "Algorithms"] },
+    { category: "Foundations", items: ["Data Structures", "OOPs", "Algorithms"] },
   ],
   projects: [
     {
@@ -44,7 +44,7 @@ export const portfolio = {
       description:
         "A responsive portfolio that combines content strategy, motion, and interface craft to make projects and progress easy to explore.",
       outcome: "Built with reusable content and component patterns for continuous iteration.",
-      tech: ["React", "TypeScript", "Framer Motion"],
+      tech: ["React19", "TypeScript", "Framer Motion", "Tailwind CSS", "shadcn/UI", "Formspree", "Vite7"],
       github: "https://github.com/Ashish-Galaxy07/galaxy-portfolio",
       image: portfolioImage,
     },
