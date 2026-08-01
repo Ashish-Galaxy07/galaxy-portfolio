@@ -1,6 +1,6 @@
-# Ashish Kumar — Portfolio
+# 🗂️ Ashish Kumar — Personal Portfolio
 
-A personal portfolio site built as a living product rather than a template — content, motion, and interface craft combined to make projects and progress easy to explore.
+A personal portfolio site built as a living product rather than a template.
 
 **Live site:** [your-vercel-url-here](#) <!-- update once deployed -->
 
@@ -12,21 +12,16 @@ A personal portfolio site built as a living product rather than a template — c
 - **Framer Motion** — animation, with `prefers-reduced-motion` support throughout
 - **Formspree** — contact form handling
 
-## Sections
-
-- **Hero** — intro and role
-- **Work** — four featured projects, including a hybrid movie recommendation engine (SVD collaborative filtering + TF-IDF content-based filtering) and a Chrome extension
-- **About** — background and current focus
-- **Skills** — languages, frontend, workflow, and CS foundations
-- **Journey** — education and ongoing work, including open-source contributions via GirlScript Summer of Code
-- **Contact** — direct message form
+## Preview
+<img width="1889" height="901" alt="image" src="https://github.com/user-attachments/assets/3e0f8b99-7133-4393-9d68-fa18f3a40834" />
+<img width="1897" height="896" alt="image" src="https://github.com/user-attachments/assets/f4b0becd-00a1-4499-b2e4-777a75abddf0" />
 
 ## Getting started
 
 ```bash
 # clone the repo
-git clone https://github.com/Ashish-Galaxy07/ashish-kumar-portfolio.git
-cd ashish-kumar-portfolio
+git clone https://github.com/Ashish-Galaxy07/galaxy-portfolio.git
+cd galaxy-portfolio
 
 # install dependencies
 npm install
